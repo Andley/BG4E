@@ -13,12 +13,61 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "GDNTG/Untitled 1.md",
+                "file": "48-Galatians/Galatians-AllinOne.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Galatians-AllinOne"
+            }
+          },
+          {
+            "id": "fc135bbbe918a729",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "48-Galatians/Gal.5.2-15.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Gal.5.2-15"
+            }
+          },
+          {
+            "id": "3cc21e5ed046dc9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "48-Galatians/Gal.5.2-15.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Gal.5.2-15"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "c1a3a9b603d99b11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7cb301425a1a847",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "48-Galatians/Gal.5.2-15.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Untitled 1"
+              "title": "Gal.5.2-15"
             }
           }
         ]
@@ -55,7 +104,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "GDNTG/Chapter12.md",
+                "file": "48-Galatians/Gal.5.2-15.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -98,7 +147,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 269.0555725097656
+    "width": 269.0555725097656,
+    "collapsed": true
   },
   "right": {
     "id": "7cf29117bbc50740",
@@ -214,13 +264,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "c50f6e96cd6c5e65",
+  "active": "3cc21e5ed046dc9c",
   "lastOpenFiles": [
-    "GDNTG/§14.md",
+    "48-Galatians/Gal.5.16-26.md",
+    "48-Galatians/Gal.5.2-15.md",
+    "48-Galatians/Gal.4.21-5.1.md",
+    "48-Galatians/Untitled.md",
+    "48-Galatians/Untitled 1.md",
+    "48-Galatians/Galatians-AllinOne.md",
+    "48-Galatians/Galatians-Interlinear-4lines.md",
     "GDNTG/Untitled 1.md",
+    "GDNTG/§14.md",
     "GDNTG/Chapter11.md",
     "48-Galatians/Gal.4.8-20.md",
-    "48-Galatians/Gal.4.21-5.1.md",
     "47-2Corinthians/未命名.md",
     "GDNTG/Chapter10.md",
     "GDNTG/Chapter09.md",
@@ -236,12 +292,6 @@
     "48-Galatians/Gal.2.1-10.md",
     "48-Galatians/Gal.2.11-14.md",
     "48-Galatians/Gal.3.1-14.md",
-    "GDNTG/Chapter06.md",
-    "46-1Corinthians/1Co.1.4-8.md",
-    "46-1Corinthians/1Co.12.2-16.md",
-    "48-Galatians/Untitled 1.md",
-    "46-1Corinthians/_index.md",
-    "46-1Corinthians/1Co.11.2-16.md",
     "GDNTG/GDNTG2.png",
     "GDNTG/GDNTG1.png",
     "48-Galatians/Pasted image 20260811160939.png",
