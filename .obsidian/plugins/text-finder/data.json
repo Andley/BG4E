@@ -11,6 +11,18 @@
   "historyRetention": "lastUsedAt",
   "searchHistory": [
     {
+      "text": "5:10",
+      "createdAt": 1796600230444,
+      "lastUsedAt": 1796600233284,
+      "count": 1
+    },
+    {
+      "text": "5L",
+      "createdAt": 1796599941087,
+      "lastUsedAt": 1796599941087,
+      "count": 1
+    },
+    {
       "text": "[",
       "createdAt": 1793064345111,
       "lastUsedAt": 1793064346307,
@@ -56,18 +68,6 @@
       "text": "<br>",
       "createdAt": 1792480089296,
       "lastUsedAt": 1792480089296,
-      "count": 1
-    },
-    {
-      "text": "<span class='punctuation'>,</span>\\n",
-      "createdAt": 1792116655362,
-      "lastUsedAt": 1792116655362,
-      "count": 1
-    },
-    {
-      "text": "<tr>",
-      "createdAt": 1790250267669,
-      "lastUsedAt": 1790250267669,
       "count": 1
     }
   ],

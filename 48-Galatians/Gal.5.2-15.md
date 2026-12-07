@@ -21,13 +21,13 @@
 - 5:6c <RUBY><ruby><ruby>ἀλλὰ<rt>惟獨 but only</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00235&m='>ἀλλά</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby>πίστις<rt>信心 faith</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04102&m='>πίστις</a></rt></ruby><rt>N-NSF</rt></RUBY> ⁅‹<RUBY><ruby><ruby>δι᾽<rt>藉著 through</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01223&m='>διά</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>ἀγάπης<rt>仁愛 love</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00026&m='>ἀγάπη</a></rt></ruby><rt>N-GSF</rt></RUBY>›a ‹<RUBY><ruby><ruby><span class='ptc'>ἐνεργουμένη</span><rt>發出 working</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01754&m='>ἐνεργέω</a></rt></ruby><rt>V-PMP-NSF</rt></RUBY>›p⁆)S <span class='punctuation'>.</span>
 - ──────────────────────────
 - 5:7a (<RUBY><ruby><ruby><span class='verb'>Ἐτρέχετε</span><rt>你們向來跑 You were running</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05143&m='>τρέχω</a></rt></ruby><rt>V-IAI-2P</rt></RUBY>)P (<RUBY><ruby><ruby>καλῶς<rt>好 well</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02573&m='>καλῶς</a></rt></ruby><rt>ADV</rt></RUBY>)A <span class='punctuation'>·</span> 
-- 5L7b (<RUBY><ruby><ruby>τίς<rt>誰 Who</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05101&m='>τίς</a></rt></ruby><rt>I-NSM</rt></RUBY>)S (<RUBY><ruby><ruby>ὑμᾶς<rt>你們 you</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04771&m='>σύ</a></rt></ruby><rt>P-2AP</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ἐνέκοψεν</span><rt>攔阻了 cut into</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01465&m='>ἐγκόπτω</a></rt></ruby><rt>V-AAI-3S</rt></RUBY>)P ⁅‹<RUBY><ruby><ruby>τῇ<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-DSF</rt></RUBY> <RUBY><ruby><ruby>ἀληθείᾳ<rt>真理 truth</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00225&m='>ἀλήθεια</a></rt></ruby><rt>N-DSF</rt></RUBY>›c <RUBY><ruby><ruby>μὴ<rt>不 not</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03361&m='>μή</a></rt></ruby><rt>PRT-N</rt></RUBY> ‹<RUBY><ruby><ruby><span class='inf'>πείθεσθαι</span><rt>使順從 to obey?</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03982&m='>πείθω</a></rt></ruby><rt>V-PPN</rt></RUBY>›p⁆A <span class='punctuation'>;</span> 
+- 5:7b (<RUBY><ruby><ruby>τίς<rt>誰 Who</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05101&m='>τίς</a></rt></ruby><rt>I-NSM</rt></RUBY>)S (<RUBY><ruby><ruby>ὑμᾶς<rt>你們 you</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04771&m='>σύ</a></rt></ruby><rt>P-2AP</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ἐνέκοψεν</span><rt>攔阻了 cut into</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01465&m='>ἐγκόπτω</a></rt></ruby><rt>V-AAI-3S</rt></RUBY>)P ⁅‹<RUBY><ruby><ruby>τῇ<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-DSF</rt></RUBY> <RUBY><ruby><ruby>ἀληθείᾳ<rt>真理 truth</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00225&m='>ἀλήθεια</a></rt></ruby><rt>N-DSF</rt></RUBY>›c <RUBY><ruby><ruby>μὴ<rt>不 not</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03361&m='>μή</a></rt></ruby><rt>PRT-N</rt></RUBY> ‹<RUBY><ruby><ruby><span class='inf'>πείθεσθαι</span><rt>使順從 to obey?</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03982&m='>πείθω</a></rt></ruby><rt>V-PPN</rt></RUBY>›p⁆A <span class='punctuation'>;</span> 
 - 5:8 (<RUBY><ruby><ruby>ἡ<rt>- [This]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-NSF</rt></RUBY> <RUBY><ruby><ruby>πεισμονὴ<rt>勸導 persuasion [is]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03988&m='>πεισμονή</a></rt></ruby><rt>N-NSF</rt></RUBY>)S <RUBY><ruby><ruby>οὐκ<rt>不 not</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03756&m='>οὐ</a></rt></ruby><rt>PRT-N</rt></RUBY> (<RUBY><ruby><ruby>ἐκ<rt>出於 of</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01537&m='>ἐκ</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>τοῦ<rt>那 the [One]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-GSM</rt></RUBY> ⁅‹<RUBY><ruby><ruby><span class='ptc'>καλοῦντος</span><rt>召喚 calling</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02564&m='>καλέω</a></rt></ruby><rt>V-PAP-GSM</rt></RUBY>›p ‹<RUBY><ruby><ruby>ὑμᾶς<rt>你們 you</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04771&m='>σύ</a></rt></ruby><rt>P-2AP</rt></RUBY>›c⁆)A <span class='punctuation'>.</span> 
 - 5:9 (<RUBY><ruby><ruby>μικρὰ<rt>一點 A little</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03398&m='>μικρός</a></rt></ruby><rt>A-NSF</rt></RUBY> <RUBY><ruby><ruby>ζύμη<rt>麵酵 leaven</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02219&m='>ζύμη</a></rt></ruby><rt>N-NSF</rt></RUBY>)S (<RUBY><ruby><ruby>ὅλον<rt>全 whole</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03650&m='>ὅλος</a></rt></ruby><rt>A-ASN</rt></RUBY> <RUBY><ruby><ruby>τὸ<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASN</rt></RUBY> <RUBY><ruby><ruby>φύραμα<rt>麵團 lump</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05445&m='>φύραμα</a></rt></ruby><rt>N-ASN</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ζυμοῖ</span><rt>能使發起來 leavens</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02220&m='>ζυμόω</a></rt></ruby><rt>V-PAI-3S</rt></RUBY>)P <span class='punctuation'>.</span> 
 - 5:10a (<RUBY><ruby><ruby>ἐγὼ<rt>我 I</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01473&m='>ἐγώ</a></rt></ruby><rt>P-1NS</rt></RUBY>)S (<RUBY><ruby><ruby><span class='verb'>πέποιθα</span><rt>確信 am confident</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03982&m='>πείθω</a></rt></ruby><rt>V-RAI-1S</rt></RUBY>)P (<RUBY><ruby><ruby>εἰς<rt>- as to</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01519&m='>εἰς</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>ὑμᾶς<rt>你們 you</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04771&m='>σύ</a></rt></ruby><rt>P-2AP</rt></RUBY>)A (<RUBY><ruby><ruby>ἐν<rt>在裡 in</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01722&m='>ἐν</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>Κυρίῳ<rt>主 [the] Lord</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02962&m='>κύριος</a></rt></ruby><rt>N-DSM</rt></RUBY>)A 
 	- 5:10b <RUBY><ruby><ruby>ὅτι<rt>- that</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03754&m='>ὅτι</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby>οὐδὲν<rt>不 no</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03762&m='>οὐδείς</a></rt></ruby><rt>A-ASN</rt></RUBY> <RUBY><ruby><ruby>ἄλλο<rt>別 other</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00243&m='>ἄλλος</a></rt></ruby><rt>A-ASN</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>φρονήσετε</span><rt>你們會懷有思想 mind will you have</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05426&m='>φρονέω</a></rt></ruby><rt>V-FAI-2P</rt></RUBY>)P <span class='punctuation'>·</span> 
 - 5:10c (<RUBY><ruby><ruby>ὁ<rt>- The [one]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-NSM</rt></RUBY>)⦇ <RUBY><ruby><ruby>δὲ<rt>但 however</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01161&m='>δέ</a></rt></ruby><rt>CONJ</rt></RUBY> ⦈(⁅‹<RUBY><ruby><ruby><span class='ptc'>ταράσσων</span><rt>騷擾 troubling</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05015&m='>ταράσσω</a></rt></ruby><rt>V-PAP-NSM</rt></RUBY>›p ‹<RUBY><ruby><ruby>ὑμᾶς<rt>你們 you</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04771&m='>σύ</a></rt></ruby><rt>P-2AP</rt></RUBY>›c⁆)S (<RUBY><ruby><ruby><span class='verb'>βαστάσει</span><rt>將會承受 will bear</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00941&m='>βαστάζω</a></rt></ruby><rt>V-FAI-3S</rt></RUBY>)P (<RUBY><ruby><ruby>τὸ<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASN</rt></RUBY> <RUBY><ruby><ruby>κρίμα<rt>懲罰 judgment</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02917&m='>κρίμα</a></rt></ruby><rt>N-ASN</rt></RUBY>)C <span class='punctuation'>,</span> 
-	- 5:10d (<RUBY><ruby><ruby>ὅστις<rt>誰 whoever</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03748&m='>ὅστις</a></rt></ruby><rt>R-NSM</rt></RUBY> <RUBY><ruby><ruby>ἐὰν<rt>無論 if</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01437&m='>ἐάν</a></rt></ruby><rt>PRT</rt></RUBY>) (<RUBY><ruby><ruby><span class='verb'>ᾖ</span><rt>他是 he might be</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01510&m='>εἰμί</a></rt></ruby><rt>V-PAS-3S</rt></RUBY>)P <span class='punctuation'>.</span> 
+- 5:10d (<RUBY><ruby><ruby>ὅστις<rt>誰 whoever</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03748&m='>ὅστις</a></rt></ruby><rt>R-NSM</rt></RUBY> <RUBY><ruby><ruby>ἐὰν<rt>無論 if</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01437&m='>ἐάν</a></rt></ruby><rt>PRT</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ᾖ</span><rt>他是 he might be</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01510&m='>εἰμί</a></rt></ruby><rt>V-PAS-3S</rt></RUBY>)P <span class='punctuation'>.</span> 
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 5:11a (<RUBY><ruby><ruby>Ἐγὼ<rt>我 I</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01473&m='>ἐγώ</a></rt></ruby><rt>P-1NS</rt></RUBY>)S <RUBY><ruby><ruby>δέ<rt>- now</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01161&m='>δέ</a></rt></ruby><rt>CONJ</rt></RUBY> <span class='punctuation'>,</span> (<RUBY><ruby><ruby>ἀδελφοί<rt>弟兄們 brothers</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00080&m='>ἀδελφός</a></rt></ruby><rt>N-VPM</rt></RUBY>)V <span class='punctuation'>,</span> 
 	- 5:11b <RUBY><ruby><ruby>εἰ<rt>若 if</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01487&m='>εἰ</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby>περιτομὴν<rt>割禮 circumcision</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04061&m='>περιτομή</a></rt></ruby><rt>N-ASF</rt></RUBY>)C (<RUBY><ruby><ruby>ἔτι<rt>仍舊 still</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02089&m='>ἔτι</a></rt></ruby><rt>ADV</rt></RUBY>)A (<RUBY><ruby><ruby><span class='verb'>κηρύσσω</span><rt>傳講 proclaim</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02784&m='>κηρύσσω</a></rt></ruby><rt>V-PAI-1S</rt></RUBY>)P <span class='punctuation'>,</span> 
@@ -64,35 +64,30 @@
 - 5:4b οἵτινες ἐν νόμῳ δικαιοῦσθε , 
 	- οἵτινες：關係代名詞，意思是「無論是誰」 (BAGD)，指向 5:4a、5:4c 主要動詞內含的主詞 (你們)。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 5:5 Ἡμεῖς γὰρ Πνεύματι ἐκ πίστεως ἐλπίδα δικαιοσύνης ἀπεκδεχόμεθα . 
 - 5:6a ἐν γὰρ Χριστῷ Ἰησοῦ οὔτε περιτομή τι ἰσχύει 
+	- τι ἰσχύει：倘若把主要動詞 ἰσχύει 理解成「有效力」的話，會是不及物動詞，那麼 τι 就會是直接受格當副詞使用；但若把 ἰσχύει 理解成「能勝任」的話，就可以當及物動詞，那麼 τι 就會是直接受格當補語使用——兩種理解意思差不多，句法上也都說得通。
 - 5:6b οὔτε ἀκροβυστία 
+	- 省略了延續 5:6a 的主要動詞 ἰσχύει。
 - 5:6c ἀλλὰ πίστις δι᾽ ἀγάπης ἐνεργουμένη .
+	- πίστις δι᾽ ἀγάπης ἐνεργουμένη：名詞(πίστις)—分詞內嵌子句(δι᾽ ἀγάπης ἐνεργουμένη) 形成 N—A 的結構。分詞 ἐνεργουμένη 的格數性與所修飾的名詞一致。
+	- 省略了延續 5:6a 的主要動詞 ἰσχύει。
 - ──────────────────────────
-- 5:7a Ἐτρέχετε καλῶς · 
-- 5L7b τίς ὑμᾶς ἐνέκοψεν τῇ ἀληθείᾳ μὴ πείθεσθαι ; 
-- 5:8 ἡ πεισμονὴ οὐκ ἐκ τοῦ καλοῦντος ὑμᾶς . 
-- 5:9 μικρὰ ζύμη ὅλον τὸ φύραμα ζυμοῖ . 
-- 5:10a ἐγὼ πέποιθα εἰς ὑμᾶς ἐν Κυρίῳ 
-- 5:10b ὅτι οὐδὲν ἄλλο φρονήσετε · 
-- 5:10c ὁ δὲ ταράσσων ὑμᾶς βαστάσει τὸ κρίμα , 
+- 5:7b τίς ὑμᾶς ἐνέκοψεν τῇ ἀληθείᾳ μὴ πείθεσθαι ; 
+	- τῇ ἀληθείᾳ μὴ πείθεσθαι：不定詞內嵌子句，雖然前面沒有冠詞 (τοῦ)、介系詞，但從上下文判斷，在此表達「目的或結果」(進深，545)。
 - 5:10d ὅστις ἐὰν ᾖ . 
+	- ὅστις ἐὰν：希臘文慣用語，意思是「無論是誰」(BAGD)。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 5:11a Ἐγὼ δέ , ἀδελφοί , 
-- 5:11b εἰ περιτομὴν ἔτι κηρύσσω , 
-- 5:11c τί ἔτι διώκομαι ; 
-- 5:11d ἄρα κατήργηται τὸ σκάνδαλον τοῦ σταυροῦ . 
 - 5:12 Ὄφελον καὶ ἀποκόψονται οἱ ἀναστατοῦντες ὑμᾶς .
+	- Ὄφελον：原本是動詞，後來變成希臘文慣用語，當作質詞使用，帶出無法達成的願望 (BAGD)。
 - ──────────────────────────
 - 5:13a Ὑμεῖς γὰρ ἐπ᾽ ἐλευθερίᾳ ἐκλήθητε , ἀδελφοί · 
+	- ἐπ᾽ ἐλευθερίᾳ：ἐπί＋間接受格的意思有很多 (BAGD)，只能從上下文判斷——在此可能是「『到…』，作為『到那裡』」之問題的回答」(BAGD)，意思是「蒙召到自由」，所以大多譯本理解成「蒙召為了自由」。
 - 5:13b μόνον μὴ τὴν ἐλευθερίαν εἰς ἀφορμὴν τῇ σαρκί , 
-- 5:13c ἀλλὰ διὰ τῆς ἀγάπης δουλεύετε ἀλλήλοις . 
-- 5:14a ὁ γὰρ πᾶς νόμος ἐν ἑνὶ λόγῳ πεπλήρωται , 
+	- 沒有動詞——從上下文判斷，意思可能是：只是不要「把、領受、改變」自由成了肉體的機會...
+	- τῇ σαρκί：從上下文判斷，在此是表達擁有的間接受格。
 - 5:14b ἐν τῷ · 5:14cd
-- 5:14c Ἀγαπήσεις τὸν πλησίον σου 
-- 5:14d ὡς σεαυτόν . 
-- 5:15a δὲ 
-- 5:15b εἰ ἀλλήλους δάκνετε 
-- 5:15c καὶ κατεσθίετε , 
+	- τῷ 有兩種理解方式：
+		- (a) 當作指示代名詞 (進深，236)，意思是「這 this」，所以 ἐν τῷ 意思是「在這 In this」，後面加上希臘文的冒號；
+		- (b) 把後面的子句 (5:14cd) 變成了實名詞 (進深，232-3)，所以 5:13bcd 形成一整個介系詞片語。
 - 5:15d βλέπετε 
-- 5:15e μὴ ὑπ᾽ ἀλλήλων ἀναλωθῆτε .
+	- 從上下文判斷，這裡是「謹慎，防備」(BAGD) 的意思，後面用 μή 帶出要防備的內容 (BAGD)。
