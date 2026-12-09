@@ -4,55 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "bcc64e0f488e6827",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "c50f6e96cd6c5e65",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "48-Galatians/Galatians-AllinOne.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Galatians-AllinOne"
-            }
-          },
-          {
-            "id": "fc135bbbe918a729",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "48-Galatians/Gal.5.2-15.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Gal.5.2-15"
-            }
-          },
-          {
-            "id": "3cc21e5ed046dc9c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "48-Galatians/Gal.5.2-15.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "Gal.5.2-15"
-            }
-          }
-        ],
-        "currentTab": 2
-      },
-      {
         "id": "c1a3a9b603d99b11",
         "type": "tabs",
         "children": [
@@ -62,12 +13,32 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "48-Galatians/Gal.5.2-15.md",
+                "file": "58-Hebrews/Heb.6.4-6.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Heb.6.4-6"
+            }
+          }
+        ]
+      },
+      {
+        "id": "eee1298488fa726a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df7980b4ae895a89",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "58-Hebrews/Heb.6.4-6.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Gal.5.2-15"
+              "title": "Heb.6.4-6"
             }
           }
         ]
@@ -264,14 +235,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "3cc21e5ed046dc9c",
+  "active": "a7cb301425a1a847",
   "lastOpenFiles": [
-    "48-Galatians/Gal.5.16-26.md",
+    "58-Hebrews/Untitled.md",
+    "58-Hebrews/Heb.6.4-6.md",
+    "58-Hebrews/語篇語言學的宏觀結構分析.md",
+    "58-Hebrews/Heb.3.7-4.13.md",
     "48-Galatians/Gal.5.2-15.md",
+    "48-Galatians/Galatians-AllinOne.md",
+    "48-Galatians/Gal.5.16-26.md",
     "48-Galatians/Gal.4.21-5.1.md",
     "48-Galatians/Untitled.md",
     "48-Galatians/Untitled 1.md",
-    "48-Galatians/Galatians-AllinOne.md",
     "48-Galatians/Galatians-Interlinear-4lines.md",
     "GDNTG/Untitled 1.md",
     "GDNTG/§14.md",
@@ -288,10 +263,6 @@
     "Tools/Phrasing-Signs.md",
     "48-Galatians/Gal.1.6-10.md",
     "48-Galatians/Adverbial Complement.md",
-    "48-Galatians/Gal.1.11-24.md",
-    "48-Galatians/Gal.2.1-10.md",
-    "48-Galatians/Gal.2.11-14.md",
-    "48-Galatians/Gal.3.1-14.md",
     "GDNTG/GDNTG2.png",
     "GDNTG/GDNTG1.png",
     "48-Galatians/Pasted image 20260811160939.png",
