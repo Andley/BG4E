@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "58-Hebrews/Heb.6.4-6.md",
+                "file": "48-Galatians/Gal.5.16-26.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Heb.6.4-6"
+              "title": "Gal.5.16-26"
             }
           }
         ]
@@ -33,12 +33,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "58-Hebrews/Heb.6.4-6.md",
+                "file": "48-Galatians/Gal.5.16-26.md",
                 "mode": "preview",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Heb.6.4-6"
+              "title": "Gal.5.16-26"
             }
           }
         ]
@@ -118,7 +118,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 269.0555725097656
+    "width": 269.0555725097656,
+    "collapsed": true
   },
   "right": {
     "id": "7cf29117bbc50740",
@@ -236,13 +237,13 @@
   },
   "active": "a7cb301425a1a847",
   "lastOpenFiles": [
-    "58-Hebrews/Untitled.md",
     "58-Hebrews/Heb.6.4-6.md",
+    "48-Galatians/Gal.5.16-26.md",
+    "58-Hebrews/Untitled.md",
     "58-Hebrews/語篇語言學的宏觀結構分析.md",
     "58-Hebrews/Heb.3.7-4.13.md",
     "48-Galatians/Gal.5.2-15.md",
     "48-Galatians/Galatians-AllinOne.md",
-    "48-Galatians/Gal.5.16-26.md",
     "48-Galatians/Gal.4.21-5.1.md",
     "48-Galatians/Untitled.md",
     "48-Galatians/Untitled 1.md",
