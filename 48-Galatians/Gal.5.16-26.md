@@ -28,7 +28,7 @@
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 5:24 (<RUBY><ruby><ruby>Οἱ<rt>那些 Those</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-NPM</rt></RUBY>)⦇ <RUBY><ruby><ruby>δὲ<rt>- now</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01161&m='>δέ</a></rt></ruby><rt>CONJ</rt></RUBY> ⦈(⸢<RUBY><ruby><ruby>τοῦ<rt>屬於 -</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-GSM</rt></RUBY> <RUBY><ruby><ruby>Χριστοῦ<rt>基督 of Christ</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05547&m='>Χριστός</a></rt></ruby><rt>N-GSM</rt></RUBY> <RUBY><ruby><ruby>Ἰησοῦ<rt>耶穌 Jesus</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02424&m='>Ἰησοῦς</a></rt></ruby><rt>N-GSM</rt></RUBY>⸣)S (<RUBY><ruby><ruby>τὴν<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASF</rt></RUBY> <RUBY><ruby><ruby>σάρκα<rt>肉體 flesh</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04561&m='>σάρξ</a></rt></ruby><rt>N-ASF</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ἐσταύρωσαν</span><rt>已經釘十字架了 have crucified</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04717&m='>σταυρόω</a></rt></ruby><rt>V-AAI-3P</rt></RUBY>)P (<RUBY><ruby><ruby>σὺν<rt>同 with</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04862&m='>σύν</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>τοῖς<rt>- [its]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-DPN</rt></RUBY> ⸢<RUBY><ruby><ruby>παθήμασιν<rt>邪情 passions</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03804&m='>πάθημα</a></rt></ruby><rt>N-DPN</rt></RUBY> <RUBY><ruby><ruby>καὶ<rt>- and</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02532&m='>καί</a></rt></ruby><rt>CONJ</rt></RUBY> <RUBY><ruby><ruby>ταῖς<rt>- -</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-DPF</rt></RUBY> <RUBY><ruby><ruby>ἐπιθυμίαις<rt>私慾 desires</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01939&m='>ἐπιθυμία</a></rt></ruby><rt>N-DPF</rt></RUBY>⸣)A <span class='punctuation'>.</span> 
 	- 5:25a <RUBY><ruby><ruby>Εἰ<rt>既然 If</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01487&m='>εἰ</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby><span class='verb'>ζῶμεν</span><rt>我們活 we live</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02198&m='>ζάω</a></rt></ruby><rt>V-PAI-1P</rt></RUBY>)P (<RUBY><ruby><ruby>Πνεύματι<rt>靠著靈 by [the] Spirit</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04151&m='>πνεῦμα</a></rt></ruby><rt>N-DSN</rt></RUBY>)A <span class='punctuation'>,</span> 
-- 5:25b )<RUBY><ruby><ruby>Πνεύματι<rt>靠著靈 by [the] Spirit</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04151&m='>πνεῦμα</a></rt></ruby><rt>N-DSN</rt></RUBY>)A (<RUBY><ruby><ruby>καὶ<rt>也 also</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02532&m='>καί</a></rt></ruby><rt>CONJ</rt></RUBY>)A (<RUBY><ruby><ruby><span class='verb'>στοιχῶμεν</span><rt>我們行走 we should walk</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04748&m='>στοιχέω</a></rt></ruby><rt>V-PAS-1P</rt></RUBY>)P <span class='punctuation'>.</span> 
+- 5:25b (<RUBY><ruby><ruby>Πνεύματι<rt>靠著靈 by [the] Spirit</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04151&m='>πνεῦμα</a></rt></ruby><rt>N-DSN</rt></RUBY>)A (<RUBY><ruby><ruby>καὶ<rt>也 also</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02532&m='>καί</a></rt></ruby><rt>CONJ</rt></RUBY>)A (<RUBY><ruby><ruby><span class='verb'>στοιχῶμεν</span><rt>我們行走 we should walk</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04748&m='>στοιχέω</a></rt></ruby><rt>V-PAS-1P</rt></RUBY>)P <span class='punctuation'>.</span> 
 - 5:26 <RUBY><ruby><ruby>μὴ<rt>不 Not</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03361&m='>μή</a></rt></ruby><rt>PRT-N</rt></RUBY> (<RUBY><ruby><ruby><span class='verb'>γινώμεθα</span><rt>要成為 we should become</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01096&m='>γίνομαι</a></rt></ruby><rt>V-PMS-1P</rt></RUBY>)P°² (<RUBY><ruby><ruby>κενόδοξοι<rt>貪圖虛名 boastful</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02755&m='>κενόδοξος</a></rt></ruby><rt>A-NPM</rt></RUBY>)C <span class='punctuation'>,</span> 
 	- ⁅‹<RUBY><ruby><ruby>ἀλλήλους<rt>彼此 one another</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00240&m='>ἀλλήλων</a></rt></ruby><rt>C-APM</rt></RUBY>›c ‹<RUBY><ruby><ruby><span class='ptc'>προκαλούμενοι</span><rt>惹氣 provoking</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=04292&m='>προκαλέω</a></rt></ruby><rt>V-PMP-NPM</rt></RUBY>›p⁆A⮥°² <span class='punctuation'>,</span> 
 	- ⁅‹<RUBY><ruby><ruby>ἀλλήλοις<rt>互相 one another</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00240&m='>ἀλλήλων</a></rt></ruby><rt>C-DPM</rt></RUBY>›c ‹<RUBY><ruby><ruby><span class='ptc'>φθονοῦντες</span><rt>嫉妒 envying</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05354&m='>φθονέω</a></rt></ruby><rt>V-PAP-NPM</rt></RUBY>›p⁆A⮥°² <span class='punctuation'>.</span>
@@ -36,31 +36,22 @@
 
 #### 句法筆記（Syntax Notes）
 
-- 5:16a Λέγω δέ , 
-- 5:16b Πνεύματι περιπατεῖτε 
 - 5:16c καὶ ἐπιθυμίαν σαρκὸς οὐ μὴ τελέσητε . 
+	- οὐ μὴ＋假設語氣動詞，代表強烈否定 (進深，307-9)。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 5:17a ἡ γὰρ σὰρξ ἐπιθυμεῖ κατὰ τοῦ Πνεύματος , 
+	- ἐπιθυμεῖ：意思應該是「渴望」。
 - 5:17b τὸ δὲ Πνεῦμα κατὰ τῆς σαρκός , 
+	- 省略主要動詞，從上下文判斷，應該是 5:17a 的 ἐπιθυμεῖ。
 - 5:17c ταῦτα γὰρ ἀλλήλοις ἀντίκειται , 
-- 5:17d ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα = ποιῆτε . 
+	- 動詞 ἀντίκειται 帶間接受格，表達敵對的對象 (BAGD)。
+- 5:17d ἵνα μὴ ἃ ἐὰν θέλητε ταῦτα ποιῆτε . 
+	- 結構：關係內嵌子句 (ἃ ἐὰν θέλητε) 當作主要動詞的補語。
+	- ἃ ἐὰν：關係代名詞 ἃ 中性複數代表「事物」，沒有先行詞又加上 ἐὰν 意思是「無論任何事物」。
+	- ταῦτα：復指代名詞 (resumptive pronoun)，把之前的關係內嵌子句濃縮成一個字重新提起，接續後面的主要動詞。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 5:18a δὲ 
-- 5:18b εἰ Πνεύματι ἄγεσθε , 
-- 5:18c οὐκ ἐστὲ ὑπὸ νόμον . 
-- 5:19a Φανερὰ δέ ἐστιν τὰ ἔργα τῆς σαρκός , 
-- 5:19b ἅτινά ἐστιν πορνεία , ἀκαθαρσία , ἀσέλγεια , 5:20 εἰδωλολατρία , φαρμακεία , ἔχθραι , ἔρις , ζῆλος , θυμοί , ἐριθεῖαι , διχοστασίαι , αἱρέσεις , 5:21a φθόνοι , μέθαι , κῶμοι καὶ τὰ ὅμοια τούτοις , 
 - 5:21b ἃ προλέγω ὑμῖν , 
+	- ἃ：可以指向 5:19a 的「肉體的事 τὰ ἔργα τῆς σαρκός」，也可以指向 5:19b 的「罪惡清單」。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 5:21c καθὼς προεῖπον 
-- 5:21d ὅτι οἱ τὰ τοιαῦτα πράσσοντες βασιλείαν Θεοῦ οὐ κληρονομήσουσιν .
-- ──────────────────────────
-- 5:22 Ὁ δὲ καρπὸς τοῦ Πνεύματός ἐστιν ἀγάπη χαρά εἰρήνη , μακροθυμία χρηστότης ἀγαθωσύνη , πίστις 5:23a πραΰτης ἐγκράτεια · 
-- 5:23b κατὰ τῶν τοιούτων οὐκ ἔστιν νόμος . 
-- ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 5:24 Οἱ δὲ τοῦ Χριστοῦ Ἰησοῦ τὴν σάρκα ἐσταύρωσαν σὺν τοῖς παθήμασιν καὶ ταῖς ἐπιθυμίαις . 
-- 5:25a Εἰ ζῶμεν Πνεύματι , 
-- 5:25b Πνεύματι καὶ στοιχῶμεν . 
-- 5:26 μὴ γινώμεθα κενόδοξοι , 
-- ἀλλήλους προκαλούμενοι , 
-- ἀλλήλοις φθονοῦντες .
+	- 語意上接續 5:19a 比較通順。
