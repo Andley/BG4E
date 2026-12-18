@@ -13,7 +13,7 @@
 - 6:2b <RUBY><ruby><ruby>καὶ<rt>就 and</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02532&m='>καί</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby>οὕτως<rt>這樣 thus</rt></ruby><rt>οὕτω, <a href='https://bible.fhl.net/new/s.php?N=0&k=03779&m='>οὕτως</a></rt></ruby><rt>ADV</rt></RUBY>)A (<RUBY><ruby><ruby><span class='verb'>ἀναπληρώσετε</span><rt>會成全 you shall fulfill</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=00378&m='>ἀναπληρόω</a></rt></ruby><rt>V-FAI-2P</rt></RUBY>)P (<RUBY><ruby><ruby>τὸν<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASM</rt></RUBY> <RUBY><ruby><ruby>νόμον<rt>律法 law</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03551&m='>νόμος</a></rt></ruby><rt>N-ASM</rt></RUBY> ⸢<RUBY><ruby><ruby>τοῦ<rt>- -</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-GSM</rt></RUBY> <RUBY><ruby><ruby>Χριστοῦ<rt>基督 of Christ</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05547&m='>Χριστός</a></rt></ruby><rt>N-GSM</rt></RUBY>⸣)C <span class='punctuation'>.</span> 
 - 6:3a ⸉<RUBY><ruby><ruby>γὰρ<rt>- for</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01063&m='>γάρ</a></rt></ruby><rt>CONJ</rt></RUBY>⸊
 	- 6:3b <RUBY><ruby><ruby>εἰ<rt>若 If</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01487&m='>εἰ</a></rt></ruby><rt>CONJ</rt></RUBY> ⸉⸊ (<RUBY><ruby><ruby><span class='verb'>δοκεῖ</span><rt>認為 thinks [himself]</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01380&m='>δοκέω</a></rt></ruby><rt>V-PAI-3S</rt></RUBY>)P (<RUBY><ruby><ruby>τις<rt>誰 anyone</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05100&m='>τις</a></rt></ruby><rt>X-NSM</rt></RUBY>)S (⁅‹<RUBY><ruby><ruby><span class='inf'>εἶναί</span><rt>是 to be</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01510&m='>εἰμί</a></rt></ruby><rt>V-PAN</rt></RUBY>›p ‹<RUBY><ruby><ruby>τι<rt>甚麼 something</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05100&m='>τις</a></rt></ruby><rt>X-NSN</rt></RUBY>›c⁆)C (⁅‹<RUBY><ruby><ruby>μηδὲν<rt>一點也不 nothing</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03367&m='>μηδείς</a></rt></ruby><rt>A-NSN</rt></RUBY>›c ‹<RUBY><ruby><ruby><span class='ptc'>ὤν</span><rt>是 being</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01510&m='>εἰμί</a></rt></ruby><rt>V-PAP-NSM</rt></RUBY>›p⁆)A <span class='punctuation'>,</span> 
-- 6:3c (<RUBY><ruby><ruby><span class='verb'>φρεναπατᾷ</span><rt>欺騙 he deceives</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05422&m='>φρεναπατάω</a></rt></ruby><rt>V-PAI-3S</rt></RUBY>)P *<RUBY><ruby><ruby>ἑαυτόν<rt>自己 himself</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01438&m='>ἑαυτοῦ</a></rt></ruby><rt>F-3ASM</rt></RUBY>)C <span class='punctuation'>.</span> 
+- 6:3c (<RUBY><ruby><ruby><span class='verb'>φρεναπατᾷ</span><rt>欺騙 he deceives</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05422&m='>φρεναπατάω</a></rt></ruby><rt>V-PAI-3S</rt></RUBY>)P (<RUBY><ruby><ruby>ἑαυτόν<rt>自己 himself</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01438&m='>ἑαυτοῦ</a></rt></ruby><rt>F-3ASM</rt></RUBY>)C <span class='punctuation'>.</span> 
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 6:4a (<RUBY><ruby><ruby>Τὸ<rt>- -</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASN</rt></RUBY>)⦇ <RUBY><ruby><ruby>δὲ<rt>- But</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01161&m='>δέ</a></rt></ruby><rt>CONJ</rt></RUBY> ⦈(<RUBY><ruby><ruby>ἔργον<rt>行為 the work</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02041&m='>ἔργον</a></rt></ruby><rt>N-ASN</rt></RUBY> <RUBY><ruby><ruby>ἑαυτοῦ<rt>自己 of himself</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01438&m='>ἑαυτοῦ</a></rt></ruby><rt>F-3GSM</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>δοκιμαζέτω</span><rt>要省察 test</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01381&m='>δοκιμάζω</a></rt></ruby><rt>V-PAM-3S</rt></RUBY>)P (<RUBY><ruby><ruby>ἕκαστος<rt>各人 each</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01538&m='>ἕκαστος</a></rt></ruby><rt>A-NSM</rt></RUBY>)S <span class='punctuation'>,</span>
 - 6:4b <RUBY><ruby><ruby>καὶ<rt>- and</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02532&m='>καί</a></rt></ruby><rt>CONJ</rt></RUBY> (<RUBY><ruby><ruby>τότε<rt>這樣 then</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=05119&m='>τότε</a></rt></ruby><rt>ADV</rt></RUBY>)A (<RUBY><ruby><ruby>εἰς<rt>在 as to</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01519&m='>εἰς</a></rt></ruby><rt>PREP</rt></RUBY> <RUBY><ruby><ruby>ἑαυτὸν<rt>自己 himself</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=01438&m='>ἑαυτοῦ</a></rt></ruby><rt>F-3ASM</rt></RUBY>)A (<RUBY><ruby><ruby>μόνον<rt>只 alone</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03441&m='>μόνος</a></rt></ruby><rt>A-ASM</rt></RUBY>)A (<RUBY><ruby><ruby>τὸ<rt>- the</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=03588&m='>ὀ</a></rt></ruby><rt>T-ASN</rt></RUBY> <RUBY><ruby><ruby>καύχημα<rt>誇耀 ground of boasting</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02745&m='>καύχημα</a></rt></ruby><rt>N-ASN</rt></RUBY>)C (<RUBY><ruby><ruby><span class='verb'>ἕξει</span><rt>他將有 he will have</rt></ruby><rt><a href='https://bible.fhl.net/new/s.php?N=0&k=02192&m='>ἔχω</a></rt></ruby><rt>V-FAI-3S</rt></RUBY>)P 
@@ -47,33 +47,28 @@
 	- καὶ：沒有放在句首，所以是副詞用法，意思是「也，亦，同此」(BAGD)。
 - 6:1b ὑμεῖς οἱ πνευματικοὶ καταρτίζετε τὸν τοιοῦτον ἐν πνεύματι πραΰτητος , 
 - 6:1c σκοπῶν σεαυτόν μὴ καὶ σὺ πειρασθῇς . 
+	- σκοπῶν σεαυτόν：分詞內嵌子句，主格、沒有冠詞，所以是副詞用法。
+	- καὶ：沒有放在句首，所以是副詞用法，意思是「也，亦，同此」(BAGD)。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
 - 6:2a Ἀλλήλων τὰ βάρη βαστάζετε 
-- 6:2b καὶ οὕτως ἀναπληρώσετε τὸν νόμον τοῦ Χριστοῦ . 
-- 6:3a γὰρ 
+	- Ἀλλήλων：擺在句首，表達強調。
 - 6:3b εἰ δοκεῖ τις εἶναί τι μηδὲν ὤν , 
-- 6:3c φρεναπατᾷ *ἑαυτόν . 
-- ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 6:4a Τὸ δὲ ἔργον ἑαυτοῦ δοκιμαζέτω ἕκαστος ,
-- 6:4b καὶ τότε εἰς ἑαυτὸν μόνον τὸ καύχημα ἕξει 
-- 6:4c καὶ οὐκ εἰς τὸν ἕτερον · 
-- 6:5 ἕκαστος γὰρ τὸ ἴδιον φορτίον βαστάσει .
+	- δοκεῖ：感知動詞，後面帶不定詞內嵌子句當間接敘述 (進深，556-8)。
+	- εἶναί τι：不定詞內嵌子句——原本不定詞的主詞 (小s) 應該是直接受格，但因為不定詞 (小p) 是 εἰμί，所以 τι 是主格。
+	- μηδὲν ὤν：分詞內嵌子句，主格、沒有冠詞，所以是副詞用法。
 - ──────────────────────────
 - 6:6 Κοινωνείτω δὲ ὁ κατηχούμενος τὸν λόγον τῷ κατηχοῦντι ἐν πᾶσιν ἀγαθοῖς . 
+	- ὁ κατηχούμενος τὸν λόγον：冠詞＋分詞內嵌子句＝實名詞。
+	- τῷ κατηχοῦντι：冠詞＋分詞＝實名詞。
 - ──────────────────────────
-- 6:7a Μὴ πλανᾶσθε , 
-- 6:7b Θεὸς οὐ μυκτηρίζεται . 
-- 6:7c γὰρ 
-- 6:7d ὃ ἐὰν σπείρῃ ἄνθρωπος , 
-- 6:7e τοῦτο καὶ θερίσει · 
 - 6:8a ὅτι ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ ἐκ τῆς σαρκὸς θερίσει φθοράν , 
+	- ὁ σπείρων εἰς τὴν σάρκα ἑαυτοῦ：冠詞＋分詞內嵌子句＝實名詞。
 - 6:8b ὁ δὲ σπείρων εἰς τὸ Πνεῦμα ἐκ τοῦ Πνεύματος θερίσει ζωὴν αἰώνιον . 
+	- ὁ ... σπείρων εἰς τὸ Πνεῦμα：冠詞＋分詞內嵌子句＝實名詞。
 - ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 6:9a δὲ 
 - 6:9b Τὸ καλὸν ποιοῦντες μὴ ἐνκακῶμεν , 
+	- Τὸ καλὸν ποιοῦντες：分詞內嵌子句，主格、沒有冠詞，所以是副詞用法。
 - 6:9c καιρῷ γὰρ ἰδίῳ θερίσομεν μὴ ἐκλυόμενοι . 
-- ⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯⋯
-- 6:10a Ἄρα οὖν 
-- 6:10b ὡς καιρὸν ἔχομεν , 
-- 6:10c ἐργαζώμεθα τὸ ἀγαθὸν πρὸς πάντας , 
-- 6:10d μάλιστα δὲ πρὸς τοὺς οἰκείους τῆς πίστεως .
+	- μὴ ἐκλυόμενοι：分詞內嵌子句，主格、沒有冠詞，所以是副詞用法。
+
+
